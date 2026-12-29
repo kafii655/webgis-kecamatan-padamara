@@ -754,3 +754,17 @@ function fnc__specialcol_(values, context) {
 function fnc_project_color(values, context) {
     return false;
 };
+
+
+
+function exp_t_KecamatanPadamara_1rule1_eval_expression(context) {
+    // ori_name  IN ('Mipiran', 'Kalitinggar', 'Karanggambas', 'Purbayasa')
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return "'Mipiran', 'Kalitinggar', 'Karanggambas', 'Purbayasa'".indexOf(feature.properties['ori_name'] ) > -1 ;
+    } else {
+        return "'Mipiran', 'Kalitinggar', 'Karanggambas', 'Purbayasa'".indexOf(feature['ori_name'] ) > -1 ;
+    }
+}
